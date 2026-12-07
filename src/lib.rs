@@ -12,7 +12,9 @@ pub struct MathFormula {
 
 impl MathFormula {
     pub fn fraction(num: MathNode, den: MathNode) -> Self {
-        Self { root: MathNode::Fraction(Box::new(num), Box::new(den)) }
+        Self {
+            root: MathNode::Fraction(Box::new(num), Box::new(den)),
+        }
     }
 }
 

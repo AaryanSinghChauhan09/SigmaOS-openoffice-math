@@ -28,7 +28,7 @@ mod tests {
         let f = MathFormula::fraction(MathNode::Number(1.0), MathNode::Symbol("x".into()));
         // Assert
         match f.root {
-            MathNode::Fraction(..) => assert!(true),
+            MathNode::Fraction(..) => {}
             _ => panic!("Expected fraction"),
         }
     }

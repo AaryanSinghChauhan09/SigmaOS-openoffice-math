@@ -8,3 +8,7 @@ description = "OpenOffice Math equation formatting, MathML tokenization, and for
 [lib]
 name = "sigmaos_openoffice_math"
 path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-openoffice-math"
+path = "src/main.rs"

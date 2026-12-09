@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-openoffice-math
 - **Description:** No GitHub description is set; component scope remains unclassified.
-- **Implementation:** Rust crate — 1 source file(s), ~268 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~294 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** Implement openoffice-math (expression parser + evaluator) (12 hours ago)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math.git
-- **Unpushed commits:** 1
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** openoffice-math-parser, mathml-formatter
@@ -26,6 +26,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## AI agent rules for future development
 
 Inspired by: Inspired by LibreOffice Math and standard expression grammars. use std::collections::BTreeMap
+- Study the named open-source counterpart(s) for interface,
+  edge-case, and packaging conventions; adopt what fits SigmaOS
+  identity and record deliberate divergences in the wiki.
 
 Fleet-wide rules (apply to every change in this repo):
 

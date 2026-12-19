@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openoffice-math-maintenance
-description: Maintain SigmaOS-openoffice-math (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-openoffice-math (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-openoffice-math Maintenance & Parity Skill

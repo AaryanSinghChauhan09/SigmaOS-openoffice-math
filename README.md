@@ -1,6 +1,6 @@
 # SigmaOS-openoffice-math
 
-No GitHub description is set; component scope remains unclassified.
+math formula parser and evaluator.
 
 - **Category:** Office
 - **Engine:** office

@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~294 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Implement openoffice-math (expression parser + evaluator) (2026-12-08)
+- **Last commit:** docs(readme): real description from crate docs (was placeholder) (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** openoffice-math-parser, mathml-formatter
@@ -43,3 +43,7 @@ Fleet-wide rules (apply to every change in this repo):
 - Never commit secrets/keys/tokens — env vars or a secret manager only.
 - Component docs live in the GitHub Wiki; this file is generated status,
   not prose documentation.
+- SigmaOS ships Arch-derived and Debian-derived (trixie) tracks. For
+  Debian-edition work follow the readiness gates in `STATUS.md`
+  (§4.1/§4.1a): d-i preseed parity, `--dry-run`-first destructive ops,
+  lintian/piuparts gates, signed `InRelease`, snapshot pinning.

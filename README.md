@@ -1,6 +1,6 @@
 # SigmaOS-openoffice-math
 
-- **Description:** Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07)
+- **Description:** Scaffold stub — consolidated into SigmaOS-office
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 2 source file(s), ~294 non-empty LOC
 - **Tests:** none detected

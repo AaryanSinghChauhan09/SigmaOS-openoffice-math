@@ -6,6 +6,12 @@
 - **Tests:** none detected
 - **Provides:** `openoffice-math-parser`, `mathml-formatter`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-office`
+
+Thin scaffold/placeholder consolidated into SigmaOS-office (working implementation); repo archived (reversible via unarchive).
+
 ## CLI
 
 ```

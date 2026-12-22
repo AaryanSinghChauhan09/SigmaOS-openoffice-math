@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-office
 
 ## Component contract
 
-- **Provides:** openoffice-math-parser, mathml-formatter
+- **Provides:** `openoffice-math-parser`, `mathml-formatter`
 - **Maturity:** Production
 - **Language:** rust
 

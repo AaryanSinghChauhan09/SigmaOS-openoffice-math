@@ -1,9 +1,9 @@
 # SigmaOS-openoffice-math
 
 - **Description:** Scaffold stub — consolidated into SigmaOS-office
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~294 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `openoffice-math-parser`, `mathml-formatter`
 
 ## Status
@@ -37,7 +37,7 @@ cargo run --release -- --help
 ## What's next
 
 - Declared next milestone: Ecosystem integration
-- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
